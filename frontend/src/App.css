@@ -1,0 +1,773 @@
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.hero {
+  position: relative;
+
+  .base,
+  .framework,
+  .vite {
+    inset-inline: 0;
+    margin: 0 auto;
+  }
+
+  .base {
+    width: 170px;
+    position: relative;
+    z-index: 0;
+  }
+
+  .framework,
+  .vite {
+    position: absolute;
+  }
+
+  .framework {
+    z-index: 1;
+    top: 34px;
+    height: 28px;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
+      scale(1.4);
+  }
+
+  .vite {
+    z-index: 0;
+    top: 107px;
+    height: 26px;
+    width: auto;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
+      scale(0.8);
+  }
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+
+  @media (max-width: 1024px) {
+    padding: 32px 20px 24px;
+    gap: 18px;
+  }
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  & > div {
+    flex: 1 1 0;
+    padding: 32px;
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  }
+
+  .icon {
+    margin-bottom: 16px;
+    width: 22px;
+    height: 22px;
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+#docs {
+  border-right: 1px solid var(--border);
+
+  @media (max-width: 1024px) {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  margin: 32px 0 0;
+
+  .logo {
+    height: 18px;
+  }
+
+  a {
+    color: var(--text-h);
+    font-size: 16px;
+    border-radius: 6px;
+    background: var(--social-bg);
+    display: flex;
+    padding: 6px 12px;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: box-shadow 0.3s;
+
+    &:hover {
+      box-shadow: var(--shadow);
+    }
+    .button-icon {
+      height: 18px;
+      width: 18px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    li {
+      flex: 1 1 calc(50% - 8px);
+    }
+
+    a {
+      width: 100%;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+  }
+}
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid var(--border);
+  @media (max-width: 1024px) {
+    height: 48px;
+  }
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}
+
+
+/* =========================================================
+   TRACE X - RISK ASSESSMENT
+   ========================================================= */
+
+.risk-assessment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.risk-score-card,
+.risk-level-card,
+.risk-metric-card {
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--social-bg);
+  min-height: 120px;
+  box-sizing: border-box;
+}
+
+.risk-score-card span,
+.risk-level-card span,
+.risk-metric-card span {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.65;
+  margin-bottom: 10px;
+}
+
+.risk-score-card strong,
+.risk-level-card strong,
+.risk-metric-card strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.risk-score-card p,
+.risk-level-card p,
+.risk-metric-card p {
+  margin: 8px 0 0;
+  font-size: 12px;
+  opacity: 0.55;
+}
+
+.risk-score-card {
+  border-left: 4px solid #ef4444;
+}
+
+.risk-level-card {
+  border-left: 4px solid #f59e0b;
+}
+
+.risk-metric-card {
+  border-left: 4px solid #6366f1;
+}
+
+@media (max-width: 900px) {
+  .risk-assessment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .risk-assessment-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   TRACE X - RISK ASSESSMENT
+   ========================================================= */
+
+.risk-assessment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.risk-score-card,
+.risk-level-card,
+.risk-metric-card {
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--social-bg);
+  min-height: 120px;
+  box-sizing: border-box;
+}
+
+.risk-score-card span,
+.risk-level-card span,
+.risk-metric-card span {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.65;
+  margin-bottom: 10px;
+}
+
+.risk-score-card strong,
+.risk-level-card strong,
+.risk-metric-card strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.risk-score-card p,
+.risk-level-card p,
+.risk-metric-card p {
+  margin: 8px 0 0;
+  font-size: 12px;
+  opacity: 0.55;
+}
+
+/* Risk Score */
+.risk-score-card {
+  border-left: 4px solid #ef4444;
+}
+
+/* Risk Level */
+.risk-level-card {
+  border-left: 4px solid #f59e0b;
+}
+
+/* Other Risk Metrics */
+.risk-metric-card {
+  border-left: 4px solid #6366f1;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .risk-assessment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .risk-assessment-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   DETECTION HISTORY PAGINATION
+   ========================================================= */
+
+.history-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: 20px 8px 8px;
+  box-sizing: border-box;
+}
+
+.pagination-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 110px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--social-bg);
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.pagination-button:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.pagination-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  flex: 1;
+  text-align: center;
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .history-pagination {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .pagination-button {
+    width: 100%;
+  }
+
+  .pagination-info {
+    order: -1;
+  }
+}
+
+/* =========================================================
+   TRACE X - CASE RESPONSE & VERIFICATION
+   Targeted styling - do not remove existing styles
+   ========================================================= */
+
+#case-command-response {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+#case-command-response .command-section {
+  width: 100%;
+}
+
+#case-command-response .command-section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+#case-command-response .command-section-header h3 {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#case-command-response .command-section-header p {
+  margin: 6px 0 0;
+  color: var(--text);
+  opacity: 0.6;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+#case-command-response .command-section-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 26px;
+  padding: 5px 10px;
+  border-radius: 999px;
+
+  color: #fca5a5;
+  background: rgba(220, 38, 38, 0.08);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   RESPONSE / VERIFICATION CARDS
+   ========================================================= */
+
+#case-command-response .diagnosis-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+#case-command-response .diagnosis-card {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 18px;
+
+  border: 1px solid var(--border);
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.02);
+}
+
+#case-command-response .diagnosis-card.full {
+  grid-column: 1 / -1;
+}
+
+#case-command-response .diagnosis-card > span {
+  display: block;
+
+  color: var(--text);
+  opacity: 0.55;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+#case-command-response .diagnosis-card > strong {
+  display: block;
+  margin-top: 8px;
+
+  color: var(--text-h);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+#case-command-response .diagnosis-card:hover {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+
+/* =========================================================
+   RESPONSE PLACEHOLDER / EVIDENCE
+   ========================================================= */
+
+#case-command-response .command-placeholder {
+  box-sizing: border-box;
+  width: 100%;
+
+  padding: 12px 14px;
+
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.025);
+
+  border: 1px solid var(--border);
+  border-radius: 8px;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+#case-command-response .command-placeholder strong {
+  color: var(--text-h);
+}
+
+
+/* =========================================================
+   RESPONSE INPUTS
+   ========================================================= */
+
+#case-command-response .case-edit-field {
+  width: 100%;
+}
+
+#case-command-response .case-input-label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: var(--text);
+  opacity: 0.65;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+#case-command-response .case-input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 10px 12px;
+
+  color: var(--text-h);
+  background: rgba(0, 0, 0, 0.25);
+
+  border: 1px solid var(--border);
+  border-radius: 8px;
+
+  outline: none;
+
+  font-family: inherit;
+  font-size: 11px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#case-command-response .case-input:focus {
+  border-color: rgba(239, 68, 68, 0.6);
+
+  box-shadow:
+    0 0 0 3px rgba(239, 68, 68, 0.08);
+}
+
+#case-command-response textarea.case-input {
+  min-height: 90px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   RESPONSE ACTION CARDS
+   ========================================================= */
+
+#case-command-response .diagnosis-card.full > div {
+  min-width: 0;
+}
+
+#case-command-response .diagnosis-card.full
+  .command-section-badge {
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   STATUS COLORS
+   ========================================================= */
+
+#case-command-response .command-section-badge {
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+#case-command-response .command-section-badge[data-status="SIMULATED"] {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.08);
+  border-color: rgba(34, 197, 94, 0.3);
+}
+
+#case-command-response .command-section-badge[data-status="APPROVED"] {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.08);
+  border-color: rgba(34, 197, 94, 0.3);
+}
+
+#case-command-response .command-section-badge[data-status="REJECTED"] {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.08);
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+
+/* =========================================================
+   VERIFICATION METRICS
+   ========================================================= */
+
+#case-command-response .diagnosis-grid
+  .diagnosis-card:not(.full) {
+  min-height: 105px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#case-command-response .diagnosis-grid
+  .diagnosis-card:not(.full)
+  strong {
+  font-size: 24px;
+}
+
+
+/* =========================================================
+   RESPONSE BUTTON AREA
+   ========================================================= */
+
+#case-command-response .create-case-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-height: 38px;
+  padding: 9px 16px;
+
+  color: #ffffff;
+
+  background: #dc2626;
+
+  border: 1px solid #ef4444;
+  border-radius: 8px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+#case-command-response .create-case-button:hover:not(:disabled) {
+  background: #b91c1c;
+  border-color: #f87171;
+  transform: translateY(-1px);
+}
+
+#case-command-response .create-case-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#case-command-response .case-cancel-button {
+  min-height: 38px;
+  padding: 9px 16px;
+
+  color: var(--text-h);
+  background: rgba(255, 255, 255, 0.025);
+
+  border: 1px solid var(--border);
+  border-radius: 8px;
+
+  font-size: 11px;
+  font-weight: 650;
+
+  cursor: pointer;
+}
+
+#case-command-response .case-cancel-button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 700px) {
+  #case-command-response .diagnosis-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #case-command-response .diagnosis-card.full {
+    grid-column: auto;
+  }
+
+  #case-command-response .command-section-header {
+    flex-direction: column;
+  }
+
+  #case-command-response .command-section-badge {
+    align-self: flex-start;
+  }
+}

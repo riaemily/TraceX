@@ -1,0 +1,50 @@
+﻿# Python environment
+proenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Django local database
+*.sqlite3
+*.sqlite
+*.db
+
+# Frontend dependencies and build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Dataset files
+dataset/
+!dataset/
+dataset/*
+!dataset/README.md
+
+# Logs and backups
+logs/
+backup/
+*.log
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

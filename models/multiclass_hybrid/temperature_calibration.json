@@ -1,0 +1,10 @@
+{
+    "method": "temperature_scaling",
+    "temperature": 1.1672501128184274,
+    "calibration_rows": 100000,
+    "raw_average_confidence": 0.9994068741798401,
+    "calibrated_average_confidence": 0.9990036019187798,
+    "raw_log_loss": 0.005543897754251859,
+    "calibrated_log_loss": 0.005274628178445437,
+    "random_state": 42
+}
