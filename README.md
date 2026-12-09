@@ -1,6 +1,10 @@
-\# TraceX
+<div align="center">
 
-\### AI-Powered Cybersecurity Threat Detection, Investigation and Response Platform
+# TraceX
+
+### AI-Powered Cybersecurity Threat Detection, Investigation and Response Platform
+
+</div>
 
 
 
